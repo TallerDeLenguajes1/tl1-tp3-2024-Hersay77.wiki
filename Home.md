@@ -4,7 +4,7 @@
 Wiki es un concepto que se utiliza en el ámbito de Internet para referirse a las páginas web cuyos contenidos pueden ser editados por múltiples usuarios a través de cualquier navegador. Dichas páginas, por lo tanto, se desarrollan a partir de la colaboración de los internautas, quienes pueden agregar, modificar o eliminar información.
 El término wiki procede del hawaiano wiki wiki, que significa “rápido”, y fue propuesto por Ward Cunningham. La noción se popularizó con el auge de Wikipedia, una enciclopedia libre y abierta que se ha constituido como uno de los sitios más visitados de la Web.
 
-[CRCTERISTICAS DEL FORMATO WIKI](https://github.com/TallerDeLenguajes1/tl1-tp3-2024-Hersay77/wiki/CARACTER%C3%8DSTICAS-DEL-FORMATO-WIKI)
+[CARCTERISTICAS DEL FORMATO WIKI](https://github.com/TallerDeLenguajes1/tl1-tp3-2024-Hersay77/wiki/CARACTER%C3%8DSTICAS-DEL-FORMATO-WIKI)
 
 [VENTAJAS Y DEVENTAJAS DE WIKI](https://github.com/TallerDeLenguajes1/tl1-tp3-2024-Hersay77/wiki/VENTAJAS-Y-DEVENTAJAS-DE-WIKI)
 
