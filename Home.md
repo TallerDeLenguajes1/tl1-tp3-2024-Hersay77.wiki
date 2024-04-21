@@ -4,11 +4,8 @@
 Wiki es un concepto que se utiliza en el ámbito de Internet para referirse a las páginas web cuyos contenidos pueden ser editados por múltiples usuarios a través de cualquier navegador. Dichas páginas, por lo tanto, se desarrollan a partir de la colaboración de los internautas, quienes pueden agregar, modificar o eliminar información.
 El término wiki procede del hawaiano wiki wiki, que significa “rápido”, y fue propuesto por Ward Cunningham. La noción se popularizó con el auge de Wikipedia, una enciclopedia libre y abierta que se ha constituido como uno de los sitios más visitados de la Web.
 
+[CRCTERISTICAS DEL FORMATO WIKI](https://github.com/TallerDeLenguajes1/tl1-tp3-2024-Hersay77/wiki/CARACTER%C3%8DSTICAS-DEL-FORMATO-WIKI)
 
-### CARACTERÍSTICAS DEL FORMATO WIKI
-El formato wiki es muy útil para la difusión de conocimientos y el trabajo en equipo. Es habitual que los wikis incluyan un historial de cambios: de esta forma es posible regresar a un estado anterior (en caso que las modificaciones realizadas no sean correctas) y corroborar quién concretó cada cambio en la información.
-Una de las grandes ventajas de un wiki es la facilidad para crear páginas de forma instantánea, sin necesidad de preocuparse por el diseño y otras cuestiones relacionadas con la estética y la organización de la información. Muchos wikis crean hipervínculos y páginas de manera automática cuando el usuario escribe una palabra o frase de cierta forma (en mayúsculas y sin espacio, entre dos corchetes, etc.).
-Entre las distintas formas de visualizar un wiki para su edición, se encuentran el código fuente (un texto plano), el HTML (renderizado a partir del código fuente) y la plantilla (que establece cómo se disponen los elementos comunes en todas las páginas
 ### PRINCIPALES VENTAJAS
 * son muy útiles ya que dan a sus usuarios la posibilidad de crear y optimizar páginas de manera instantánea, brindándoles mucha flexibilidad y libertad. Gracias a esto, se han convertido en un formato muy popular, que se beneficia de los infinitos aportes de la comunidad;
 * es esperable que el contenido de los wikis sea vigente, aunque esto depende de varios factores, como ser la popularidad de la materia que tratan;
