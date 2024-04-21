@@ -1,0 +1,5 @@
+# CARACTERÍSTICAS DEL FORMATO WIKI
+
+El formato wiki es muy útil para la difusión de conocimientos y el trabajo en equipo. Es habitual que los wikis incluyan un historial de cambios: de esta forma es posible regresar a un estado anterior (en caso que las modificaciones realizadas no sean correctas) y corroborar quién concretó cada cambio en la información.
+Una de las grandes ventajas de un wiki es la facilidad para crear páginas de forma instantánea, sin necesidad de preocuparse por el diseño y otras cuestiones relacionadas con la estética y la organización de la información. Muchos wikis crean hipervínculos y páginas de manera automática cuando el usuario escribe una palabra o frase de cierta forma (en mayúsculas y sin espacio, entre dos corchetes, etc.).
+Entre las distintas formas de visualizar un wiki para su edición, se encuentran el código fuente (un texto plano), el HTML (renderizado a partir del código fuente) y la plantilla (que establece cómo se disponen los elementos comunes en todas las páginas
